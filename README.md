@@ -27,6 +27,10 @@ Council service requests triaged under a written policy: Claude suggests, a dete
 </tr>
 </table>
 
+<a href="docs/poster.en.jpg"><img src="docs/poster.en.jpg" width="300" alt="One-page poster"></a>
+
+**One-page poster** · [中文](docs/poster.zh.jpg)
+
 **What you can check**
 
 - **A written policy decides; the model only proposes.** A deterministic Gate checks the request against written rules, and the model may raise a priority but never lower it. → [how it works](https://rivulet.evanh.dev/walkthrough/)
@@ -93,6 +97,6 @@ The source, a code tour on a call, the architecture and interfaces, the decision
 
 ## Status, source &amp; terms
 
-In active development — an independent portfolio prototype, **not an official City of Hobart, Tasmanian Government or council service**. Every request is synthetic, and nothing is written to a real council system. A curated showcase: this write-up, the films and the cards only — no source code, no data and no evidence files. Public data used by the prototype (City of Hobart open data and the LIST, © State of Tasmania) keeps its own licence; credits are on the terms page.
+In active development — an independent portfolio prototype, **not an official City of Hobart, Tasmanian Government or council service**. Every request is synthetic, and nothing is written to a real council system. A curated showcase: this write-up, the poster, the films and the cards only — no source code, no data and no evidence files. Public data used by the prototype (City of Hobart open data and the LIST, © State of Tasmania) keeps its own licence; credits are on the terms page.
 
 © 2026 Rivulet LocalOps. All rights reserved; see [LICENSE](LICENSE). Without written permission, nothing in this repository may be copied, republished or adapted, and the project's code and design may not be rebuilt, whether by hand, with automated tools or with AI cloning tools. The code may not be reverse engineered except where the law allows, and the content may not be scraped, bulk-downloaded or used to train or evaluate AI models. Uses the law already allows, such as fair dealing for review or news reporting, are not affected. Sharing links is welcome. Terms, licences and privacy: [terms page](https://rivulet.evanh.dev/terms/).
